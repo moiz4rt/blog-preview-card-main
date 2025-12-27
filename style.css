@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root {
+    /* Colors */
+    --yellow: #F4D04E;
+
+    /* Spacing */
+    --s-lg: 24px;
+    --s-md: 12px;
+    --s-sm: 8px;
+    --s-xs: 4px;
+    
+    /* Font Sizes */
+    --f-lg: 24px;
+    --f-md: 16px;
+    --f-sm: 14px;
+}
+
+*{margin:0;padding:0;box-sizing: border-box;}
+
+body {
+    font-family: "Figtree", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--yellow);
+    line-height: 1.5;
+}
+
+.card {
+    background-color: #fff;
+    width: 384px;
+    padding: var(--s-lg);
+    border: 1px solid black;
+    border-radius: var(--s-lg);
+    box-shadow: 8px 8px 1px black;
+    margin-bottom: 1em;
+}
+
+.card .illustration {
+    width: 100%;
+    margin-bottom: var(--f-md);
+    border-radius: var(--s-md);
+}
+
+
+.card .tag {
+    background-color: var(--yellow);
+    display: block;
+    width: fit-content;
+    font-size: var(--f-sm);
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: var(--s-xs);
+    margin-bottom: var(--s-md);
+}
+
+
+.card time {
+    display: block;
+    font-size: var(--f-sm);
+    margin-bottom: var(--s-md);
+}
+
+.card h2 {
+    font-weight: bold;
+    font-size: var(--f-lg);
+    margin-bottom: var(--s-md);
+}
+
+.card p {
+    margin-bottom: var(--s-lg);
+}
+
+.card .author {
+    display: flex;
+    align-items: center;
+    gap: var(--s-md);
+    font-size: var(--f-sm);
+    font-weight: bold;
+    font-style: normal;
+}
+
+.card .author img {
+    width: 32px;
+    height: 32px;
+}
+
+@media only screen and (max-width: 375px) {
+    .card {
+        width: 327px;
+    }
+
+    .card p {
+        font-size: var(--f-sm);
+    }
+}
